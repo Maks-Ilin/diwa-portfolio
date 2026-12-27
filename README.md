@@ -1,4 +1,4 @@
-# Максим Ильин · DIWA
+# Максим Ильин · Портфолио
 
 Разрабатываю приложения для Windows и Android, инструменты обработки данных и цифровые рабочие формы.
 
@@ -8,11 +8,11 @@
 
 | Проект | Что делает | Скачать |
 |---|---|---|
-| [Аудиты](projects/audit.md) | Контрольные листы, фиксация несоответствий, отчёты | [Android APK](https://github.com/Maks-Ilin/diwa-portfolio/releases/download/v0.1-demo/Audits-Android-Demo.apk) |
-| [QR-учёт](projects/qr.md) | Сканирование, защита от дублей, учёт коробок | [Android APK](https://github.com/Maks-Ilin/diwa-portfolio/releases/download/v0.1-demo/QR-Android-Demo.apk) |
-| [Объединение отчётов](projects/reports.md) | Обработка Excel, проверка ошибок, журнал | [Windows ZIP](https://github.com/Maks-Ilin/diwa-portfolio/releases/download/v0.1-demo/Reports-Windows-Demo-v2.zip) |
-| [Рабочие инструкции](projects/instructions.md) | Фотографии, пометки, создание документов | [Android APK](https://github.com/Maks-Ilin/diwa-portfolio/releases/download/v0.1-demo/Instructions-Android-Demo.apk) |
-| [Входной контроль — ИК](projects/incoming-control.md) | Учёт проверок, дефектов и доработок, выгрузка XLSX | [Android APK](https://github.com/Maks-Ilin/diwa-portfolio/releases/download/v0.1-demo/Incoming-Control-Android-Demo.apk) |
+| [Аудиты](projects/audit.md) | Контрольные листы, фиксация несоответствий, отчёты | [Android APK](https://github.com/Maks-Ilin/portfolio/releases/download/v0.1-demo/Audits-Android-Demo.apk) |
+| [QR-учёт](projects/qr.md) | Сканирование, защита от дублей, учёт коробок | [Android APK](https://github.com/Maks-Ilin/portfolio/releases/download/v0.1-demo/QR-Android-Demo.apk) |
+| [Объединение отчётов](projects/reports.md) | Обработка Excel, проверка ошибок, журнал | [Windows ZIP](https://github.com/Maks-Ilin/portfolio/releases/download/v0.1-demo/Reports-Windows-Demo-v2.zip) |
+| [Рабочие инструкции](projects/instructions.md) | Фотографии, пометки, создание документов | [Android APK](https://github.com/Maks-Ilin/portfolio/releases/download/v0.1-demo/Instructions-Android-Demo.apk) |
+| [Входной контроль — ИК](projects/incoming-control.md) | Учёт проверок, дефектов и доработок, выгрузка XLSX | [Android APK](https://github.com/Maks-Ilin/portfolio/releases/download/v0.1-demo/Incoming-Control-Android-Demo.apk) |
 
 ## Как попробовать
 
@@ -20,7 +20,7 @@ Android: скачайте APK нужного проекта на устройс�
 
 Windows: распакуйте ZIP и запустите исполняемый файл. Для обработки таблиц нужен установленный Microsoft Excel. [Скачать тестовые отчёты с вымышленными данными](Demo-Reports.zip) · [Инструкция к тестовым файлам](demo-data/README.md).
 
-[Все демонстрационные сборки](https://github.com/Maks-Ilin/diwa-portfolio/releases/tag/v0.1-demo)
+[Все демонстрационные сборки](https://github.com/Maks-Ilin/portfolio/releases/tag/v0.1-demo)
 
 ## Интерфейсы
 

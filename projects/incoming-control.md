@@ -8,7 +8,7 @@
 
 Приложение разработано на заказ для промышленной компании.
 
-[Скачать демонстрационную сборку Android](https://github.com/Maks-Ilin/diwa-portfolio/releases/download/v0.1-demo/Incoming-Control-Android-Demo.apk)
+[Скачать демонстрационную сборку Android](https://github.com/Maks-Ilin/portfolio/releases/download/v0.1-demo/Incoming-Control-Android-Demo.apk)
 
 Устанавливается отдельно от рабочего приложения. Исходный код закрыт. В новой установке журнал пустой; данные и ФИО в примере ниже вымышлены.
 

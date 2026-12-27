@@ -6,7 +6,7 @@
 
 Приложение разработано на заказ для промышленной компании. Фотографии в примере сохранены с разрешения заказчика.
 
-[Скачать демонстрационную сборку Android](https://github.com/Maks-Ilin/diwa-portfolio/releases/download/v0.1-demo/Instructions-Android-Demo.apk)
+[Скачать демонстрационную сборку Android](https://github.com/Maks-Ilin/portfolio/releases/download/v0.1-demo/Instructions-Android-Demo.apk)
 
 Демонстрационная версия устанавливается отдельно от рабочего приложения. Исходный код закрыт.
 

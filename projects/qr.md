@@ -6,7 +6,7 @@
 
 Приложение разработано на заказ для промышленной компании.
 
-[Скачать APK для Android 9 и новее](https://github.com/Maks-Ilin/diwa-portfolio/releases/download/v0.1-demo/QR-Android-Demo.apk).
+[Скачать APK для Android 9 и новее](https://github.com/Maks-Ilin/portfolio/releases/download/v0.1-demo/QR-Android-Demo.apk).
 
 При первом запуске задайте собственный PIN из четырёх цифр. Демонстрационная версия устанавливается отдельно от рабочего приложения. Исходный код закрыт.
 
