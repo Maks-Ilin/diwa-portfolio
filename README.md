@@ -2,17 +2,23 @@
 
 Разрабатываю приложения для Windows и Android, инструменты обработки данных и цифровые рабочие формы.
 
-Представленные приложения разработаны на заказ для промышленной компании.
+Представленные приложения разработаны на заказ для промышленной компании. Здесь доступны демонстрационные сборки и реальные скриншоты интерфейсов. Исходный код приложений закрыт.
 
 ## Проекты
 
-| Проект | Что делает | Технологии |
+| Проект | Что делает | Скачать |
 |---|---|---|
-| [Аудиты](projects/audit.md) | Контрольные листы, несоответствия, отчёты | Kotlin, Android |
-| [QR-учёт](projects/qr.md) | Сканирование, защита от дублей, учёт коробок | Java, SQLite, Android |
-| [Объединение отчётов](projects/reports.md) | Обработка Excel, проверка ошибок, журнал | C#, WPF, .NET |
-| [Рабочие инструкции](projects/instructions.md) | Фото, пометки, подготовка документов | Kotlin, Android |
+| [Аудиты](projects/audit.md) | Контрольные листы, фиксация несоответствий, отчёты | [Android APK](https://github.com/Maks-Ilin/diwa-portfolio/releases/download/v0.1-demo/Audits-Android-Demo.apk) |
+| [QR-учёт](projects/qr.md) | Сканирование, защита от дублей, учёт коробок | [Android APK](https://github.com/Maks-Ilin/diwa-portfolio/releases/download/v0.1-demo/QR-Android-Demo.apk) |
+| [Объединение отчётов](projects/reports.md) | Обработка Excel, проверка ошибок, журнал | [Windows ZIP](https://github.com/Maks-Ilin/diwa-portfolio/releases/download/v0.1-demo/Reports-Windows-Demo.zip) |
+| [Рабочие инструкции](projects/instructions.md) | Фотографии, пометки, создание документов | [Android APK](https://github.com/Maks-Ilin/diwa-portfolio/releases/download/v0.1-demo/Instructions-Android-Demo.apk) |
 
-[Тестовые отчёты с вымышленными данными](demo-data/README.md)
+## Как попробовать
 
-Исходный код приложений закрыт. [Скачать демонстрационную сборку Windows](https://github.com/Maks-Ilin/diwa-portfolio/releases/download/v0.1-demo/Reports-Windows-Demo.zip). Снимки интерфейсов и Android-сборки добавляются после проверки.
+Android: скачайте APK нужного проекта на устройство и откройте файл для установки. Демонстрационные версии устанавливаются отдельно от рабочих приложений. В QR-приложении при первом запуске задайте собственный PIN из четырёх цифр.
+
+Windows: распакуйте ZIP и запустите исполняемый файл. Для обработки таблиц нужен установленный Microsoft Excel. [Скачать тестовые отчёты с вымышленными данными](Demo-Reports.zip) · [Инструкция к тестовым файлам](demo-data/README.md).
+
+[Все демонстрационные сборки](https://github.com/Maks-Ilin/diwa-portfolio/releases/tag/v0.1-demo)
+
+Дополнительно готовится демонстрационная версия приложения входного контроля (ИК). Она будет добавлена после сборки и проверки.
