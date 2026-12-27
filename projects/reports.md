@@ -6,7 +6,7 @@
 
 Приложение разработано на заказ для промышленной компании.
 
-[Скачать демонстрационную сборку Windows](https://github.com/Maks-Ilin/diwa-portfolio/releases/download/v0.1-demo/Reports-Windows-Demo.zip) · [Скачать тестовые таблицы](../Demo-Reports.zip)
+[Скачать демонстрационную сборку Windows](https://github.com/Maks-Ilin/diwa-portfolio/releases/download/v0.1-demo/Reports-Windows-Demo-v2.zip) · [Скачать тестовые таблицы](../Demo-Reports.zip)
 
 Распакуйте архив и запустите исполняемый файл на Windows. Для обработки таблиц нужен установленный Microsoft Excel. Исходный код приложения закрыт. Демонстрационные файлы содержат вымышленные данные.
 

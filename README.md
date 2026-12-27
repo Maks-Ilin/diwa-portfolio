@@ -10,8 +10,9 @@
 |---|---|---|
 | [Аудиты](projects/audit.md) | Контрольные листы, фиксация несоответствий, отчёты | [Android APK](https://github.com/Maks-Ilin/diwa-portfolio/releases/download/v0.1-demo/Audits-Android-Demo.apk) |
 | [QR-учёт](projects/qr.md) | Сканирование, защита от дублей, учёт коробок | [Android APK](https://github.com/Maks-Ilin/diwa-portfolio/releases/download/v0.1-demo/QR-Android-Demo.apk) |
-| [Объединение отчётов](projects/reports.md) | Обработка Excel, проверка ошибок, журнал | [Windows ZIP](https://github.com/Maks-Ilin/diwa-portfolio/releases/download/v0.1-demo/Reports-Windows-Demo.zip) |
+| [Объединение отчётов](projects/reports.md) | Обработка Excel, проверка ошибок, журнал | [Windows ZIP](https://github.com/Maks-Ilin/diwa-portfolio/releases/download/v0.1-demo/Reports-Windows-Demo-v2.zip) |
 | [Рабочие инструкции](projects/instructions.md) | Фотографии, пометки, создание документов | [Android APK](https://github.com/Maks-Ilin/diwa-portfolio/releases/download/v0.1-demo/Instructions-Android-Demo.apk) |
+| [Входной контроль — ИК](projects/incoming-control.md) | Учёт проверок, дефектов и доработок, выгрузка XLSX | [Android APK](https://github.com/Maks-Ilin/diwa-portfolio/releases/download/v0.1-demo/Incoming-Control-Android-Demo.apk) |
 
 ## Как попробовать
 
@@ -21,4 +22,24 @@ Windows: распакуйте ZIP и запустите исполняемый �
 
 [Все демонстрационные сборки](https://github.com/Maks-Ilin/diwa-portfolio/releases/tag/v0.1-demo)
 
-Дополнительно готовится демонстрационная версия приложения входного контроля (ИК). Она будет добавлена после сборки и проверки.
+## Интерфейсы
+
+### Проведение аудитов
+
+[![Контрольный лист аудита](screenshots/audit/checklist.png)](projects/audit.md)
+
+### QR-учёт
+
+[![Учёт деталей](screenshots/qr/parts.png)](projects/qr.md)
+
+### Объединение отчётов
+
+[![Объединитель Excel](screenshots/reports-main.png)](projects/reports.md)
+
+### Рабочие инструкции
+
+[![Редактор инструкций](screenshots/instructions/editor.png)](projects/instructions.md)
+
+### Входной контроль
+
+[![Главное меню ИК](screenshots/incoming-control/home.png)](projects/incoming-control.md)
